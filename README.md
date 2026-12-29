@@ -2,9 +2,6 @@
 <img src="https://komarev.com/ghpvc/?username=misaanthropy&style=plastic&color=9F3336&label=little+traitors&abbreviated=false">
 </p>
 <p align="center">
-<img src="https://files.catbox.moe/yt260v.png">
-</p>
-<p align="center">
   <picture>
 <img width="480" alt="worldeater" src="https://files.catbox.moe/8y38sa.png" />
 </p>
