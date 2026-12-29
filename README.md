@@ -7,14 +7,14 @@
 </p>
 <p align="center">
   <a href="https://viciousfangs.atabook.org">
-    <img src="https://files.catbox.moe/kqr701.png" alt="ata" height="50">
+    <img src="https://files.catbox.moe/b9dqg1.png" alt="ata" height="50">
   </a>
   &nbsp;&nbsp;
   <a href="https://viciousfangs.straw.page">
-    <img src="https://files.catbox.moe/g2a9p5.png" alt="strawpage" height="50">
+    <img src="https://files.catbox.moe/cvl493.png" alt="strawpage" height="50">
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/viciousfangs">
-    <img src="https://files.catbox.moe/p4pa36.png" alt="main" height="50">
+    <img src="https://files.catbox.moe/s2wd8u.png" alt="main" height="50">
   </a>
 </p>
