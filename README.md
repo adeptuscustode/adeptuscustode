@@ -3,7 +3,7 @@
 </p>
 <p align="center">
   <picture>
-<img width="370" alt="tson" src="https://files.catbox.moe/yp00pe.png" />
+<img width="310" alt="tson" src="https://files.catbox.moe/yp00pe.png" />
 </p>
 <p align="center">
   <a href="https://viciousfangs.atabook.org">
